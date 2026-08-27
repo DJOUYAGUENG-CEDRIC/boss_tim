@@ -2,7 +2,7 @@ import './globals.css';
 
 export const metadata = {
   title: 'Boss Tim',
-  description: 'Assistant Apple of Fortune — Code promo TMF44',
+  description: 'Assistant Apple of Fortune — Code promo TiM7',
   icons: {
     icon: '/apple.png',
   },
